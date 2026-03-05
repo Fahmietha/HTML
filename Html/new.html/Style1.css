@@ -1,0 +1,35 @@
+*{
+   /* background-color: rgb(252, 147, 147); */
+    color:rgb(0, 0, 0);
+    font-family:Arial, Helvetica, sans-serif; */
+}
+body{
+    background-color:rgb(230, 77, 158);
+}
+#name{
+    font-family:monospace;
+    font-size: 25px;
+    color:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h1{
+    text-align: center;
+    color:beige;
+}
+h2{
+    text-align: center;
+    color:antiquewhite;
+}
+header,footer{
+    background-color: blanchedalmond;
+
+}
+#about_me{
+    display: flex;
+}
+#My profile{
+     margin-left: 10px;
+}
+#skills{
+    margin-left 10px;
+}
+  
